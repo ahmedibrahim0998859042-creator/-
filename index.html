@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مدارس الانفال | الدقة والتميز</title>
+<meta name="description" content="مدارس الانفال: الدقة والتميز. المرحلة الابتدائية والمتوسطة والثانوية. سجّل الآن.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<style>
+  /* ===== غيّر ألوان الهوية من هنا بعد استخراجها من اللوجو ===== */
+  :root{
+    --primary:#1e3a8a;      /* اللون الأساسي */
+    --primary-dark:#142a6b;
+    --accent:#f59e0b;       /* اللون الثانوي */
+    --soft:#eef3ff;
+    --ink:#1f2937;
+  }
+  html{scroll-behavior:smooth;scroll-padding-top:90px}
+  body{font-family:'Cairo',sans-serif;color:var(--ink);background:#fff}
+  .bg-primary{background:var(--primary)} .text-primary{color:var(--primary)}
+  .bg-accent{background:var(--accent)} .text-accent{color:var(--accent)}
+  .btn{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;border-radius:.6rem;padding:.7rem 1.4rem;transition:.2s}
+  .btn-accent{background:var(--accent);color:#fff}.btn-accent:hover{filter:brightness(.92)}
+  .btn-line{border:2px solid var(--primary);color:var(--primary)}.btn-line:hover{background:var(--primary);color:#fff}
+  .card{background:#fff;border-radius:1rem;box-shadow:0 6px 24px rgba(30,58,138,.08);transition:.2s}
+  .card:hover{transform:translateY(-4px)}
+  .nav a.active{color:var(--primary);border-bottom:3px solid var(--accent)}
+  .hero-art{background:linear-gradient(135deg,var(--primary),#3b5bdb 60%,var(--accent))}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card{transition:none}}
+</style>
+</head>
+<body>
+
+<!-- الشريط العلوي -->
+<div class="bg-white border-b">
+  <div class="max-w-6xl mx-auto px-4 py-2 flex items-center justify-between text-sm">
+    <a href="#contact" class="btn btn-accent !py-1.5 !px-4 text-sm">سجّل الآن</a>
+    <a href="tel:+966111374516" class="font-semibold text-primary" dir="ltr">📞 011 137 4516</a>
+  </div>
+</div>
+
+<!-- الهيدر -->
+<header class="sticky top-0 z-40 bg-white/95 backdrop-blur shadow-sm">
+  <div class="max-w-6xl mx-auto px-4 flex items-center justify-between h-16">
+    <a href="#home" class="flex items-center gap-3">
+      <img src="logo.png" alt="شعار مدارس الانفال" class="h-11 w-auto" onerror="this.style.display='none'">
+      <span class="font-black text-primary text-lg leading-tight">مدارس الانفال<small class="block text-xs font-semibold text-gray-500">الدقة والتميز</small></span>
+    </a>
+    <nav class="nav hidden md:flex gap-6 font-semibold text-gray-600">
+      <a href="#home" class="py-5">الرئيسية</a>
+      <a href="#stages" class="py-5">المراحل الدراسية</a>
+      <a href="#why" class="py-5">لماذا نحن</a>
+      <a href="#news" class="py-5">الأخبار والأنشطة</a>
+      <a href="#contact" class="py-5">التسجيل والتواصل</a>
+    </nav>
+    <button id="menuBtn" class="md:hidden p-2 text-primary" aria-label="القائمة" aria-expanded="false">
+      <svg width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"><path d="M4 7h20M4 14h20M4 21h20"/></svg>
+    </button>
+  </div>
+  <nav id="mobileNav" class="hidden md:hidden border-t bg-white px-4 pb-3 font-semibold">
+    <a href="#home" class="block py-2">الرئيسية</a>
+    <a href="#stages" class="block py-2">المراحل الدراسية</a>
+    <a href="#why" class="block py-2">لماذا نحن</a>
+    <a href="#news" class="block py-2">الأخبار والأنشطة</a>
+    <a href="#contact" class="block py-2">التسجيل والتواصل</a>
+  </nav>
+</header>
+
+<main>
+<!-- البانر -->
+<section id="home" class="relative overflow-hidden" style="background:var(--soft)">
+  <div class="max-w-6xl mx-auto px-4 py-12 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+    <div>
+      <span class="inline-block bg-white text-primary text-sm font-bold rounded-full px-4 py-1 shadow-sm mb-4">التسجيل مفتوح للعام الدراسي الجديد</span>
+      <h1 class="text-4xl md:text-6xl font-black text-primary leading-tight">الدقة والتميز<br><span class="text-accent">نبني جيل المستقبل</span></h1>
+      <p class="mt-5 text-gray-600 text-lg max-w-md">في مدارس الانفال نلتزم بالدقة في التعليم والتميز في النتائج، من المرحلة الابتدائية حتى الثانوية.</p>
+      <div class="mt-7 flex flex-wrap gap-3">
+        <a href="#contact" class="btn btn-accent">التسجيل والقبول</a>
+        <a href="#stages" class="btn btn-line">استكشف المراحل</a>
+      </div>
+      <ul class="mt-6 flex flex-wrap gap-x-6 gap-y-1 text-sm font-semibold text-gray-600">
+        <li>✔ نسبة نجاح 95%</li><li>✔ ثلاث مراحل دراسية</li>
+      </ul>
+    </div>
+    <div class="hero-art rounded-3xl aspect-[4/3] flex items-center justify-center shadow-xl relative">
+      <img src="logo.png" alt="" class="w-1/3 drop-shadow-xl" onerror="this.outerHTML='<span class=&quot;text-8xl&quot;>🏫</span>'">
+      <span class="absolute bottom-4 right-4 bg-white/90 text-primary font-black rounded-xl px-4 py-2">الدقة والتميز</span>
+    </div>
+  </div>
+</section>
+
+<!-- المراحل -->
+<section id="stages" class="max-w-6xl mx-auto px-4 py-16">
+  <h2 class="text-3xl font-black text-primary text-center">المراحل الدراسية</h2>
+  <p class="text-center text-gray-500 mt-2">رحلة تعليمية متكاملة تبدأ من الابتدائية وتنتهي بالتخرج</p>
+  <div class="mt-10 grid sm:grid-cols-3 gap-6">
+    <article class="card p-6 text-center border-t-4" style="border-color:var(--accent)">
+      <div class="text-5xl mb-3">📘</div><h3 class="font-black text-xl text-primary">المرحلة الابتدائية</h3>
+      <p class="text-gray-600 mt-2 text-sm">نؤسس المهارات الأولى في القراءة والكتابة والحساب بأسلوب دقيق وممتع.</p>
+    </article>
+    <article class="card p-6 text-center border-t-4" style="border-color:var(--primary)">
+      <div class="text-5xl mb-3">🔬</div><h3 class="font-black text-xl text-primary">المرحلة المتوسطة</h3>
+      <p class="text-gray-600 mt-2 text-sm">ننمّي التفكير والاعتماد على النفس ونعزز مهارات التعلم.</p>
+    </article>
+    <article class="card p-6 text-center border-t-4" style="border-color:var(--accent)">
+      <div class="text-5xl mb-3">🎓</div><h3 class="font-black text-xl text-primary">المرحلة الثانوية</h3>
+      <p class="text-gray-600 mt-2 text-sm">نجهّز الطالب للجامعة وسوق العمل بتميز أكاديمي وتوجيه مستمر.</p>
+    </article>
+  </div>
+</section>
+
+<!-- لماذا -->
+<section id="why" style="background:var(--soft)" class="py-16">
+  <div class="max-w-6xl mx-auto px-4">
+    <h2 class="text-3xl font-black text-primary text-center">لماذا مدارس الانفال؟</h2>
+    <p class="text-center text-gray-500 mt-2">ست مزايا تجعلنا خيارك الأول</p>
+    <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+      <div class="card p-5 flex gap-4"><span class="text-3xl">🎯</span><div><h3 class="font-bold text-primary">الدقة في التعليم</h3><p class="text-sm text-gray-600">متابعة منتظمة لمستوى كل طالب.</p></div></div>
+      <div class="card p-5 flex gap-4"><span class="text-3xl">🏆</span><div><h3 class="font-bold text-primary">التميز في النتائج</h3><p class="text-sm text-gray-600">نسبة نجاح تصل إلى 95%.</p></div></div>
+      <div class="card p-5 flex gap-4"><span class="text-3xl">👩‍🏫</span><div><h3 class="font-bold text-primary">كادر تعليمي مؤهل</h3><p class="text-sm text-gray-600">معلمون ذوو خبرة وكفاءة.</p></div></div>
+      <div class="card p-5 flex gap-4"><span class="text-3xl">🛡️</span><div><h3 class="font-bold text-primary">بيئة آمنة</h3><p class="text-sm text-gray-600">رعاية واهتمام بسلامة الطلاب.</p></div></div>
+      <div class="card p-5 flex gap-4"><span class="text-3xl">🤝</span><div><h3 class="font-bold text-primary">شراكة مع الأسرة</h3><p class="text-sm text-gray-600">تواصل دائم مع أولياء الأمور.</p></div></div>
+      <div class="card p-5 flex gap-4"><span class="text-3xl">⚽</span><div><h3 class="font-bold text-primary">أنشطة متنوعة</h3><p class="text-sm text-gray-600">أنشطة علمية ورياضية وثقافية.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- الإحصائيات -->
+<section class="bg-primary text-white py-12">
+  <div class="max-w-4xl mx-auto px-4 grid grid-cols-3 gap-4 text-center">
+    <div><div class="text-4xl md:text-5xl font-black text-accent"><span data-count="95">95</span>%</div><p class="mt-1 text-sm md:text-base">نسبة النجاح</p></div>
+    <div><div class="text-4xl md:text-5xl font-black text-accent"><span data-count="3">3</span></div><p class="mt-1 text-sm md:text-base">مراحل دراسية</p></div>
+    <div><div class="text-3xl md:text-4xl font-black text-accent pt-1">الدقة</div><p class="mt-1 text-sm md:text-base">والتميز نهجنا</p></div>
+  </div>
+</section>
+
+<!-- الأخبار -->
+<section id="news" class="max-w-6xl mx-auto px-4 py-16">
+  <h2 class="text-3xl font-black text-primary text-center">أخبار وأنشطة المدرسة</h2>
+  <p class="text-center text-gray-500 mt-2">تابع أحدث فعاليات المدرسة</p>
+  <div class="mt-10 grid md:grid-cols-3 gap-6">
+    <article class="card overflow-hidden"><div class="h-40 hero-art flex items-center justify-center text-5xl">🔬</div><div class="p-5"><h3 class="font-bold text-primary">معرض العلوم السنوي</h3><p class="text-sm text-gray-600 mt-1">عرض الطلاب مشاريعهم العلمية أمام أولياء الأمور.</p></div></article>
+    <article class="card overflow-hidden"><div class="h-40 hero-art flex items-center justify-center text-5xl">🏃</div><div class="p-5"><h3 class="font-bold text-primary">اليوم الرياضي</h3><p class="text-sm text-gray-600 mt-1">منافسات ومسابقات رياضية بمشاركة جميع المراحل.</p></div></article>
+    <article class="card overflow-hidden"><div class="h-40 hero-art flex items-center justify-center text-5xl">🏅</div><div class="p-5"><h3 class="font-bold text-primary">تكريم المتفوقين</h3><p class="text-sm text-gray-600 mt-1">حفل لتكريم الطلاب المتميزين في الدقة والتحصيل.</p></div></article>
+  </div>
+</section>
+</main>
+
+<!-- الفوتر / التواصل -->
+<footer id="contact" class="bg-primary text-white pt-12 pb-6">
+  <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-3 gap-8">
+    <div>
+      <div class="flex items-center gap-3 mb-3">
+        <img src="logo.png" alt="شعار مدارس الانفال" class="h-12 bg-white rounded-lg p-1" onerror="this.style.display='none'">
+        <span class="font-black text-xl">مدارس الانفال</span>
+      </div>
+      <p class="text-white/80 text-sm">الدقة والتميز في كل مرحلة دراسية.</p>
+    </div>
+    <div>
+      <h3 class="font-black mb-3 text-accent">تواصل معنا</h3>
+      <p class="mb-2" dir="ltr" style="text-align:right">📞 011 137 4516</p>
+      <p class="mb-4">📍 جنوب حدائق ماجيلاند</p>
+      <a href="https://wa.me/966111374516?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%A3%D8%B1%D9%8A%D8%AF%20%D8%A7%D9%84%D8%AA%D8%B3%D8%AC%D9%8A%D9%84%20%D9%81%D9%8A%20%D9%85%D8%AF%D8%A7%D8%B1%D8%B3%20%D8%A7%D9%84%D8%A7%D9%86%D9%81%D8%A7%D9%84" target="_blank" rel="noopener" class="btn btn-accent">سجّل عبر واتساب</a>
+    </div>
+    <div>
+      <h3 class="font-black mb-3 text-accent">موقعنا</h3>
+      <iframe title="موقع المدرسة" class="w-full h-40 rounded-xl border-0" loading="lazy"
+        src="https://www.google.com/maps?q=%D8%AD%D8%AF%D8%A7%D8%A6%D9%82+%D9%85%D8%A7%D8%AC%D9%8A%D9%84%D8%A7%D9%86%D8%AF&output=embed"></iframe>
+    </div>
+  </div>
+  <p class="text-center text-white/60 text-xs mt-8">© <span id="yr"></span> مدارس الانفال. جميع الحقوق محفوظة.</p>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const btn = document.getElementById('menuBtn'), mnav = document.getElementById('mobileNav');
+  btn.addEventListener('click', () => {
+    const open = mnav.classList.toggle('hidden') === false;
+    btn.setAttribute('aria-expanded', open);
+  });
+  mnav.querySelectorAll('a').forEach(a => a.addEventListener('click', () => mnav.classList.add('hidden')));
+  // تمييز القسم الحالي في القائمة
+  const links = document.querySelectorAll('.nav a');
+  const secs = [...links].map(a => document.querySelector(a.getAttribute('href')));
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.getAttribute('href') === '#' + e.target.id));
+  }), {rootMargin: '-40% 0px -55% 0px'});
+  secs.forEach(s => s && io.observe(s));
+</script>
+</body>
+</html>
